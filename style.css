@@ -1,0 +1,90 @@
+body {
+	background-color: #FFCCC9;
+	color: #A63A50;
+	font-family: lora;
+	font-size: 18px;
+	font-weight: 40px;
+	}
+
+h2, h3 {
+	font-family: lora;
+	}	
+
+h1 {
+	font-family: grenze gotisch;
+	letter-spacing: 1px;
+	font-size: 60px;
+	color: #A63A50
+	}
+
+h2 {
+	font-weight: 800px;
+	letter-spacing: 3px;
+	font-size: 35px;
+	color: #606A54
+	}
+
+a {
+	font-family: grenze gotisch;
+	text-decoration: none; 
+	color: #7A896B;
+	font-weight: 450px;
+	font-size: 24px;
+	transition: color 0.6s ease;
+	}
+
+a:hover {
+	color: #A63A50;
+	}
+
+
+/*custom design with class*/
+.container {
+	width: 900px;
+	margin: 40px auto;
+	}
+
+.card-white {
+	background-color: white;
+	padding: 30px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 15px;
+	margin: 60px 0px;
+	text-align: center;
+	}
+
+.img-circle {
+	border-radius: 50%;
+	}
+
+.btn-blue {
+	background-color: #7A896B;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px;
+	}
+
+.btn-blue:hover {
+	background-color: black;
+	color: white;
+	}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+	}
+
+.list-inline li {
+	display:inline;
+	padding: 10px;
+	}
+
+#introduction p {
+	margin-bottom: 40px;
+}
+
+
+	
+
+
+
